@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "forkRepository": "https://github.com/retrom-project/pcsx_rearmed",
+  "defaultBranch": "retrom/g588e1338f85a",
+  "upstreamMirrorBranch": "master",
+  "upstreams": [
+    {
+      "role": "emulatorjs-core",
+      "repository": "https://github.com/EmulatorJS/pcsx_rearmed",
+      "refType": "COMMIT",
+      "ref": "588e1338f85a5867e46245f861e3d5958e7a4592",
+      "commit": "588e1338f85a5867e46245f861e3d5958e7a4592"
+    },
+    {
+      "role": "emulatorjs-retroarch-linker",
+      "repository": "https://github.com/EmulatorJS/RetroArch",
+      "refType": "COMMIT",
+      "ref": "6dd4353937ef48b6ec0bfbdbb15d1c5992d86927",
+      "commit": "6dd4353937ef48b6ec0bfbdbb15d1c5992d86927"
+    }
+  ],
+  "adapterAbi": "emulatorjs-state-v1",
+  "releaseTagPattern": "^retrom-core-g588e1338f85a-r[1-9][0-9]*(-rc\\.[1-9][0-9]*)?$",
+  "releaseAssets": [
+    "pcsx_rearmed-wasm.data",
+    "COPYING",
+    "source.tar.gz",
+    "rpg-runtime-release.json"
+  ]
+}
